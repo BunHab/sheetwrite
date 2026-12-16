@@ -1,5 +1,12 @@
 # @sheetwrite/xlsx
 
+## 0.8.1
+
+### Patch Changes
+
+- [#2027](https://github.com/chh-ay/sheetwrite/pull/2027) [`15c54fb`](https://github.com/chh-ay/sheetwrite/commit/15c54fb6967db1fba720455f211e417a39162450) Thanks [@chh-ay](https://github.com/chh-ay)! - Opening a workbook whose tables Excel fills from queries, such as Power Query, gives one warning that names every such table, instead of one warning per table. It says what happens: the tables' data is imported, the query links are kept so Excel can refresh them after export, and Sheetwrite does not refresh them.
+- Updated dependencies: @sheetwrite/core@0.8.1
+
 ## 0.8.0
 
 ### Minor Changes
